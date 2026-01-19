@@ -11,7 +11,9 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+  url      = env("DATABASE_URL")
 }
+
 
 
 // -> users can register and login, once login  happens jwt, jwtguard
